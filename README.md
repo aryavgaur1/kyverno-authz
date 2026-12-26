@@ -24,9 +24,9 @@ Installation and reference documents are available [here](https://kyverno.github
 
 👉 **[Local Installation](https://kyverno.github.io/kyverno-authz/latest/quick-start/local-install/)**
 
-## RoadMap
+## Feature requests
 
-For detailed information on our planned features and upcoming updates, please [view our Roadmap](./ROADMAP.md).
+See the [open enhancement issues](https://github.com/kyverno/kyverno-authz/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement) for proposed features and their discussions.
 
 ## 🙋‍♂️ Getting Help
 
